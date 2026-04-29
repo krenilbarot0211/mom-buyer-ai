@@ -8,6 +8,17 @@ MomBuyer AI is a Streamlit app that helps mothers compare two child-focused prod
 - English and Arabic output
 - Transparent AI tools and workflow documentation
 
+#video
+
+
+
+https://github.com/user-attachments/assets/a60a8de9-c8a8-4241-b493-ab8572fc4c29
+
+
+
+
+
+
 ## How To Run
 
 ```bash
