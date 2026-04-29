@@ -1,0 +1,134 @@
+[
+  {
+    "id": "carrier_cuddle_01",
+    "category": "Baby Carriers",
+    "name": "CuddleNest Ergonomic Baby Carrier",
+    "price": 2199,
+    "currency": "₹",
+    "rating": 4.6,
+    "review_count": 1240,
+    "age_range": "3-24 months",
+    "materials": "breathable cotton blend, padded shoulder straps, reinforced stitching",
+    "features": ["ergonomic support", "breathable fabric", "adjustable straps", "machine washable"],
+    "safety_notes": ["secure buckle", "ergonomic hip support", "non-toxic fabric dye"],
+    "comfort_notes": "Parents liked the soft padding and balanced shoulder support for longer carrying.",
+    "durability_notes": "Reinforced stitching and washable fabric make it suitable for daily use.",
+    "reviews": [
+      "Very comfortable for my baby and the padded straps made it easy for me to carry for longer walks.",
+      "The fabric feels soft and breathable, and the buckle feels secure.",
+      "Good value because it is washable and adjustable as the baby grows.",
+      "A little warm in peak summer but still supportive and sturdy."
+    ],
+    "source": "Generated dataset for academic demo"
+  },
+  {
+    "id": "carrier_budget_02",
+    "category": "Baby Carriers",
+    "name": "TinySteps Light Baby Carrier",
+    "price": 1499,
+    "currency": "₹",
+    "rating": 4.1,
+    "review_count": 680,
+    "age_range": "4-18 months",
+    "materials": "poly-cotton fabric, basic foam padding",
+    "features": ["lightweight", "front carry", "budget friendly", "simple buckle"],
+    "safety_notes": ["secure buckle", "basic back support"],
+    "comfort_notes": "Parents found it lightweight for short trips, but some reviews said padding is thin.",
+    "durability_notes": "Works for occasional use, but fabric may feel less premium after repeated washing.",
+    "reviews": [
+      "Good price and lightweight for short shopping trips.",
+      "The carrier is easy to wear but the shoulder padding feels thin.",
+      "My baby was comfortable for a short time, but longer use felt a little tight.",
+      "Budget friendly and useful, though not as sturdy as premium carriers."
+    ],
+    "source": "Generated dataset for academic demo"
+  },
+  {
+    "id": "bag_sprout_01",
+    "category": "School Bags",
+    "name": "Sprout Junior Padded School Bag",
+    "price": 1199,
+    "currency": "₹",
+    "rating": 4.5,
+    "review_count": 2100,
+    "age_range": "5-9 years",
+    "materials": "water-resistant polyester, padded mesh back, reinforced zipper",
+    "features": ["padded back", "lightweight", "water-resistant", "side bottle pocket"],
+    "safety_notes": ["rounded zipper pulls", "reflective strip", "non-toxic print"],
+    "comfort_notes": "The padded back and broad straps reduce shoulder pressure for school use.",
+    "durability_notes": "Reinforced zipper and stitching are designed for daily classroom use.",
+    "reviews": [
+      "Comfortable straps and the bag feels lightweight even with books.",
+      "Good value and the zipper is sturdy.",
+      "The reflective strip is useful for early morning school travel.",
+      "Bottle pocket is handy, but the front pocket could be larger."
+    ],
+    "source": "Generated dataset for academic demo"
+  },
+  {
+    "id": "bag_rainbow_02",
+    "category": "School Bags",
+    "name": "RainbowBee Kids Backpack",
+    "price": 899,
+    "currency": "₹",
+    "rating": 4.0,
+    "review_count": 930,
+    "age_range": "4-7 years",
+    "materials": "printed polyester, foam straps",
+    "features": ["colorful design", "lightweight", "two compartments", "budget friendly"],
+    "safety_notes": ["rounded corners", "soft handle"],
+    "comfort_notes": "Children liked the design; parents said it is comfortable when not overloaded.",
+    "durability_notes": "Best for lighter school loads or activity classes.",
+    "reviews": [
+      "My child loves the colorful design and it is easy to carry.",
+      "Good low price, but the material feels thin.",
+      "Comfortable for small books, not ideal for heavy daily load.",
+      "The print is nice but the zipper is not as strong as expected."
+    ],
+    "source": "Generated dataset for academic demo"
+  },
+  {
+    "id": "bottle_aqua_01",
+    "category": "Water Bottles",
+    "name": "AquaKid Stainless Steel Bottle",
+    "price": 749,
+    "currency": "₹",
+    "rating": 4.7,
+    "review_count": 3100,
+    "age_range": "3-10 years",
+    "materials": "food-grade stainless steel, BPA-free cap",
+    "features": ["leakproof lid", "easy grip", "BPA-free", "wide mouth cleaning"],
+    "safety_notes": ["food-grade steel", "BPA-free", "rounded rim"],
+    "comfort_notes": "Easy for children to hold and simple for parents to clean.",
+    "durability_notes": "Steel body resists daily bumps better than plastic bottles.",
+    "reviews": [
+      "No leak in the school bag and the steel feels durable.",
+      "Easy to clean and safe because it is BPA-free.",
+      "Good value for the quality and my child can open it easily.",
+      "A little heavier than plastic but much more reliable."
+    ],
+    "source": "Generated dataset for academic demo"
+  },
+  {
+    "id": "bottle_sipper_02",
+    "category": "Water Bottles",
+    "name": "HappySip Plastic Sipper Bottle",
+    "price": 399,
+    "currency": "₹",
+    "rating": 3.9,
+    "review_count": 760,
+    "age_range": "2-6 years",
+    "materials": "BPA-free plastic, silicone straw",
+    "features": ["straw sipper", "lightweight", "easy open cap", "budget friendly"],
+    "safety_notes": ["BPA-free plastic", "soft straw"],
+    "comfort_notes": "Very light for younger children, but straw cleaning needs attention.",
+    "durability_notes": "Good for gentle use; plastic body can scratch with rough handling.",
+    "reviews": [
+      "Very lightweight and my toddler likes the straw.",
+      "Low price is good, but it can leak if the cap is not closed carefully.",
+      "Easy for small hands but cleaning the straw is difficult.",
+      "Useful for home and short trips, not the most durable bottle."
+    ],
+    "source": "Generated dataset for academic demo"
+  }
+]
